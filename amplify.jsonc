@@ -1,0 +1,13 @@
+{
+  "name": "luisfergromo",
+  "env": {
+    "production": {},
+    "preview": {}
+  },
+  "deploy": {
+    "install": "npm ci",
+    "build": "npm run build:prod",
+    "output_directory": "dist/luisfergromo-web"
+  },
+  "spa_fallback": "/index.html"
+}
